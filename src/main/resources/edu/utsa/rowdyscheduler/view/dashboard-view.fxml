@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="16" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.utsa.rowdyscheduler.controller.DashboardController">
+    <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+
+    <VBox spacing="2">
+        <Label fx:id="greetingLabel" styleClass="screen-title"/>
+        <Label text="Everything you need to plan your semester." styleClass="screen-subtitle"/>
+    </VBox>
+
+    <!-- Three summary cards -->
+    <HBox spacing="14">
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Schedule Builder" styleClass="card-title"/>
+            <Label fx:id="scheduleSummaryLabel" wrapText="true"/>
+            <Button text="Open Schedule" userData="schedule-view.fxml" onAction="#onGo" styleClass="primary-button"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Find Classes" styleClass="card-title"/>
+            <Label text="Search by major, time, campus and seats." wrapText="true"/>
+            <Button text="Browse Classes" userData="find-classes-view.fxml" onAction="#onGo" styleClass="secondary-button"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Degree Progress" styleClass="card-title"/>
+            <Label fx:id="degreeSummaryLabel" wrapText="true"/>
+            <Button text="View Progress" userData="degree-view.fxml" onAction="#onGo" styleClass="secondary-button"/>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="14" VBox.vgrow="ALWAYS">
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Upcoming dates" styleClass="card-title"/>
+            <ListView fx:id="upcomingList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Saved schedule" styleClass="card-title"/>
+            <ListView fx:id="scheduleList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </HBox>
+
+    <!-- Preferences: used by the "Fit check" on Class Details -->
+    <HBox styleClass="card" spacing="10" alignment="CENTER_LEFT">
+        <Label text="My preferences:" styleClass="card-title"/>
+        <Label text="Days"/>
+        <ComboBox fx:id="prefDaysChoice"/>
+        <Label text="Campus"/>
+        <ComboBox fx:id="prefCampusChoice"/>
+        <Button text="Save Preferences" onAction="#onSavePreferences" styleClass="secondary-button"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Reminders" userData="reminders-view.fxml" onAction="#onGo" styleClass="link-button"/>
+        <Button text="Locations" userData="locations-view.fxml" onAction="#onGo" styleClass="link-button"/>
+        <Button text="Professor Info" userData="professor-view.fxml" onAction="#onGo" styleClass="link-button"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.utsa.rowdyscheduler.controller.DegreeController">
+    <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+
+    <VBox spacing="2">
+        <Label text="My Degree" styleClass="screen-title"/>
+        <Label text="Track completed, in-progress and remaining requirements." styleClass="screen-subtitle"/>
+    </VBox>
+
+    <VBox styleClass="card" spacing="8">
+        <Label fx:id="degreeLabel" styleClass="card-title"/>
+        <ProgressBar fx:id="progressBar" maxWidth="Infinity"/>
+        <Label fx:id="creditsLabel"/>
+    </VBox>
+
+    <HBox spacing="14" VBox.vgrow="ALWAYS">
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Completed" styleClass="card-title"/>
+            <ListView fx:id="completedList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="In progress" styleClass="card-title"/>
+            <ListView fx:id="inProgressList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Remaining required" styleClass="card-title"/>
+            <ListView fx:id="remainingList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </HBox>
+
+    <VBox styleClass="card" spacing="8">
+        <Label text="Recommended next courses (open, and they fit your schedule)" styleClass="card-title"/>
+        <ListView fx:id="recommendedList" prefHeight="130"/>
+        <Button text="Open Class Details" onAction="#onOpenRecommended" styleClass="primary-button"/>
+    </VBox>
+</VBox>

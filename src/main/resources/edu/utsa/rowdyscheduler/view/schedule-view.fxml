@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.utsa.rowdyscheduler.controller.ScheduleController">
+    <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <VBox spacing="2">
+            <Label text="Schedule Builder" styleClass="screen-title"/>
+            <Label fx:id="termLabel" styleClass="screen-subtitle"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Add Class" userData="find-classes-view.fxml" onAction="#onGo" styleClass="primary-button"/>
+    </HBox>
+
+    <HBox spacing="14" VBox.vgrow="ALWAYS">
+        <!-- The weekly grid is drawn in code by ScheduleController.drawGrid() -->
+        <ScrollPane fitToWidth="true" HBox.hgrow="ALWAYS" styleClass="card">
+            <GridPane fx:id="scheduleGrid" hgap="2" vgap="0"/>
+        </ScrollPane>
+
+        <VBox styleClass="card" spacing="8" prefWidth="290">
+            <Label text="Planned classes" styleClass="card-title"/>
+            <ListView fx:id="plannedList" VBox.vgrow="ALWAYS"/>
+            <Button text="Edit Selected" onAction="#onEditSelected" styleClass="secondary-button" maxWidth="Infinity"/>
+            <Button text="Delete Selected" onAction="#onDeleteSelected" styleClass="danger-button" maxWidth="Infinity"/>
+            <Button text="Save Schedule" onAction="#onSaveSchedule" styleClass="primary-button" maxWidth="Infinity"/>
+            <Button text="Clear Whole Schedule" onAction="#onClearSchedule" styleClass="link-button" maxWidth="Infinity"/>
+        </VBox>
+    </HBox>
+</VBox>

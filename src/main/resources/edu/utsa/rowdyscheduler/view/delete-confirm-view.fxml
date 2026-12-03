@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="edu.utsa.rowdyscheduler.controller.DeleteConfirmController">
+    <VBox styleClass="card" spacing="12" maxWidth="420" maxHeight="-Infinity">
+        <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
+        <Label text="!" styleClass="warning-badge"/>
+        <Label fx:id="questionLabel" styleClass="card-title" wrapText="true"/>
+        <Label text="This removes the class from your planned schedule. You can add it again later from Find Classes." wrapText="true"/>
+        <HBox spacing="10">
+            <Button text="Cancel" onAction="#onCancel" styleClass="secondary-button"/>
+            <Button text="Remove Course" onAction="#onConfirmRemove" styleClass="danger-button"/>
+        </HBox>
+    </VBox>
+</StackPane>

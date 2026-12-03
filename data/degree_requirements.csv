@@ -1,0 +1,130 @@
+degreeId,category,courseCode,title,credits,notes
+CS-BS,Required,CS1083,Programming I for Computer Scientists,3,
+CS-BS,Required,CS2113,Fundamentals of Object-Oriented Programming,3,
+CS-BS,Required,CS2123,Data Structures,3,
+CS-BS,Required,CS2233,Discrete Mathematical Structures,3,
+CS-BS,Required,CS2713,Computer Programming in C,3,
+CS-BS,Required,CS3333,Mathematical Foundations of Computer Science,3,
+CS-BS,Required,CS3343,Design and Analysis of Algorithms,3,
+CS-BS,Required,CS3423,Systems Programming,3,
+CS-BS,Required,CS3443,Application Programming,3,
+CS-BS,Required,CS3733,Operating Systems,3,
+CS-BS,Required,CS3843,Computer Organization,3,
+CS-BS,Required,CS3853,Computer Architecture,3,
+CS-BS,Required,MAT1213,Calculus I,3,
+CS-BS,Required,MAT1223,Calculus II,3,
+CS-BS,Required,MAT2253,Applied Linear Algebra,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT3013,Foundations of Mathematics,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT3213,Foundations of Analysis,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT3233,Modern Algebra,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT3613,Differential Equations I,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT3633,Numerical Analysis,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT4213,Real Analysis I,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT4223,Real Analysis II,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT4233,Modern Abstract Algebra,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT4273,Topology,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),MAT4333,Probability and Computing,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),STA3003,Statistical Methods and Applications,3,
+CS-BS,Upper-division elective option (up to 6 credits of MAT/STA),STA3513,Probability,3,
+CS-BS,Concentration: Cloud and Systems (required),CS4843,Cloud Computing,3,Declare after CS 3423 with C- or better
+CS-BS,Concentration: Cloud and Systems (choose 3),CS3873,Computer Networks,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4243,Large-Scale Data Management,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4633,Simulation Techniques,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4663,Distributed and Cloud Systems Security,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4713,Compiler Construction,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4823,Parallel and Distributed Computing,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4833,Embedded Systems,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4853,Advanced Systems Programming,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4863,Distributed Systems,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cloud and Systems (choose 3),CS4963,Advanced Topics in Systems and Cloud,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (required),CS3113,Principles of Cybersecurity,3,Declare after CS 2123 with C- or better
+CS-BS,Concentration: Cybersecurity (choose 3),CS3433,Computer and Information Security,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4353,Unix and Network Security,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4363,Cryptography,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4453,Penetration Testing,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4463,Steganography,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4473,Cryptocurrencies and Bitcoins,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4483,Cybersecurity Foundations and Practice,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4493,Advanced Topics in Cybersecurity,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4643,Mobile and Wireless Network and Technologies,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4653,Software and Malware Reverse Engineering,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4663,Distributed and Cloud Systems Security,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4673,Cyber Operations,3,An elective counts toward only one concentration
+CS-BS,Concentration: Cybersecurity (choose 3),CS4683,Secure Software Development and Analysis,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (required: one of),CS3753,Data Science,3,Declare after CS 3343 with C- or better; or CS 3763
+CS-BS,Concentration: AI and Data Science (required: one of),CS3763,Data Science with Biomedical Applications,3,Declare after CS 3343 with C- or better; or CS 3753
+CS-BS,Concentration: AI and Data Science (required: one of),CS3793,Artificial Intelligence,3,or CS 4253
+CS-BS,Concentration: AI and Data Science (required: one of),CS4253,Machine Learning,3,or CS 3793
+CS-BS,Concentration: AI and Data Science (choose 2),CS3743,Database Systems,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS3793,Artificial Intelligence,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4153,Developing AI Tools for K-12,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4223,Bioinformatics I: Algorithms for Biological Data,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4233,Bioinformatics II: Statistical Learning for Biological Data,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4243,Large-Scale Data Management,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4253,Machine Learning,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4263,Deep Learning,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4303,Introduction to Optimization,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4333,Probability and Computing,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4373,Data Mining,3,An elective counts toward only one concentration
+CS-BS,Concentration: AI and Data Science (choose 2),CS4973,Advanced Topics in Data Science,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (required),CS3773,Software Engineering,3,Declare after CS 3443 with C- or better
+CS-BS,Concentration: Software Engineering (choose 2),CS3723,Programming Languages,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4113,Software Architecture and Design,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4123,Software Maintenance and Evolution,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4143,Software Modeling and Analysis,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4153,Developing AI Tools for K-12,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4393,User Interfaces,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4413,Web Technologies,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4613,Project Management and Senior Design I,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4623,Project Management and Senior Design II,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4683,Secure Software Development and Analysis,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4723,Software Validation and Quality Assurance,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4743,Enterprise Software Engineering,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4773,Object-Oriented Design Patterns,3,An elective counts toward only one concentration
+CS-BS,Concentration: Software Engineering (choose 2),CS4783,Advanced Software Engineering,3,An elective counts toward only one concentration
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1113,Introduction to the Designed Environment,3,Gateway; core and major
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1213,Design 1,3,Gateway
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1223,Design 2,3,Gateway
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1313,Design Visualization 1,3,Gateway
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1331,Design Visualization 2,1,Gateway
+ARCH-BS,Foundation year (C- or better; 2 attempts max),ARC1513,Great Buildings and Cities,3,Gateway; core and major
+ARCH-BS,Architecture program sequence,ARC2156,Design 3,6,Gateway must be complete
+ARCH-BS,Architecture program sequence,ARC2166,Design 4,6,
+ARCH-BS,Architecture program sequence,ARC2133,Principles of Architectural Structures,3,
+ARCH-BS,Architecture program sequence,ARC2233,Principles of Environmental Systems,3,
+ARCH-BS,Architecture program sequence,ARC2413,Global History of Architecture and Urbanism: Prehistory to Medieval,3,core and major
+ARCH-BS,Architecture program sequence,ARC2423,Global History of Architecture and Urbanism: Renaissance to 19th Century,3,
+ARCH-BS,Architecture program sequence,ARC3433,Topics in Architecture and Thought,3,
+ARCH-BS,Architecture program sequence,ARC3613,History of Modern Architecture,3,
+ARCH-BS,Architecture program sequence,ARC4183,Environmental Systems,3,
+ARCH-BS,Architecture program sequence,ARC4283,Architectural Structures,3,
+ARCH-BS,Architecture program sequence,CSM2113,Construction Materials and Methods,3,
+ARCH-BS,Architecture program sequence,ARC3XX3,Upper-division ARC elective,3,any approved upper-division ARC course
+ARCH-BS,Upper-division design studio,ARC3156,Architectural Technical Studio,6,
+ARCH-BS,Upper-division design studio,ARC4156,Architectural Topic Studio,6,
+ARCH-BS,Study abroad studio,ARC4816,International Studies Studio,6,
+ARCH-BS,Systems studio,ARC4246,Building Systems Studio,6,
+ARCH-BS,International studies coursework,ARC4833,International Studies Drawing Seminar,3,
+ARCH-BS,International studies coursework (choose one),ARC4843,International Studies History Seminar,3,or ARC 4823
+ARCH-BS,International studies coursework (choose one),ARC4823,International Studies Theory Seminar,3,or ARC 4843
+BBA-GBA,Common Body of Knowledge (CBK),ACC2013,Principles of Accounting I,3,
+BBA-GBA,Common Body of Knowledge (CBK),ACC2033,Principles of Accounting II,3,
+BBA-GBA,Common Body of Knowledge (CBK),ECO2013,Introductory Macroeconomics,3,also satisfies Component Area Option core
+BBA-GBA,Common Body of Knowledge (CBK),ECO2023,Introductory Microeconomics,3,also satisfies Social and Behavioral Sciences core
+BBA-GBA,Common Body of Knowledge (CBK),FIN3013,Principles of Business Finance,3,
+BBA-GBA,Common Body of Knowledge (CBK),GBA3001,Foundations of Business Career Readiness,1,may be replaced by MGT 3003 (with GBA 3002)
+BBA-GBA,Common Body of Knowledge (CBK),GBA3002,Communication for Business,2,may be replaced by MGT 3003 (with GBA 3001)
+BBA-GBA,Common Body of Knowledge (CBK),ISC3003,Principles of Information Systems for Management,3,
+BBA-GBA,Common Body of Knowledge (CBK),MAT1053,Mathematics for Business,3,Gateway; also satisfies Math core; MAT 1093/1213/1214/1223/1224 may substitute
+BBA-GBA,Common Body of Knowledge (CBK),MGT3013,"Introduction to Organization Theory, Behavior, and Management",3,
+BBA-GBA,Common Body of Knowledge (CBK),MGT3113,"Legal, Social, and Ethical Issues in Business",3,
+BBA-GBA,Common Body of Knowledge (CBK),MKT3013,Principles of Marketing,3,
+BBA-GBA,Common Body of Knowledge (CBK),BAN1023,Introduction to Business Statistics,3,
+BBA-GBA,Common Body of Knowledge (CBK),BAN3123,Fundamentals of Business Analytics,3,
+BBA-GBA,Common Body of Knowledge (CBK),SCM3013,Principles of Operations and Supply Chain Management,3,
+BBA-GBA,CBK experiential learning (choose at least one),MGT4893,Management Strategy,3,recommended; take in semester of graduation
+BBA-GBA,CBK experiential learning (choose at least one),GBA4033,Communication and Visualization of Impactful Research,3,
+BBA-GBA,CBK experiential learning (choose at least one),GBA4873,Global Business Immersion I,3,
+BBA-GBA,CBK experiential learning (choose at least one),GBA4893,Business Consulting Practicum,3,
+BBA-GBA,CBK experiential learning (choose at least one),GBA4993,Honors Thesis,3,
+BBA-GBA,Career Compass,BU1010,Career Compass: Professional Development Program,0,graduation requirement; auto-enrolled on completion

@@ -1,0 +1,27 @@
+[
+  {
+    "scheduleId": "SCH-S001",
+    "studentId": "S001",
+    "term": "Fall 2027",
+    "courseIds": ["CS3443-01", "STA3003-02", "IS4483-01"],
+    "notes": {
+      "CS3443-01": "Need room for coding projects. Prefer Main Campus."
+    }
+  },
+  {
+    "scheduleId": "SCH-S002",
+    "studentId": "S002",
+    "term": "Fall 2027",
+    "courseIds": ["CS3443-02", "CS3873-01", "CS2073-01"],
+    "notes": {}
+  },
+  {
+    "scheduleId": "SCH-S003",
+    "studentId": "S003",
+    "term": "Fall 2027",
+    "courseIds": ["ARC2166-01", "ARC2133-01"],
+    "notes": {
+      "ARC2166-01": "Studio runs long. Keep afternoons free."
+    }
+  }
+]

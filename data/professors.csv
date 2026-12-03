@@ -1,0 +1,35 @@
+professorId,name,department,courseId,rating,comment
+P001,Dr. Morgan Lee,Computer Science,CS3443,5,"Clear lectures, fair projects"
+P001,Dr. Morgan Lee,Computer Science,CS3443,4,Heavy workload but you learn a lot
+P001,Dr. Morgan Lee,Computer Science,CS1063,5,Great intro instructor
+P001,Dr. Morgan Lee,Computer Science,CS3873,3,"Material is dense, office hours help"
+P002,Dr. Priya Raman,Information Systems,IS3413,4,"Organized, posts slides early"
+P002,Dr. Priya Raman,Information Systems,IS4113,4,Hands-on labs
+P002,Dr. Priya Raman,Information Systems,IS2063,5,Very approachable
+P003,Dr. Carlos Vega,Marketing,MKT3013,3,Group project heavy
+P003,Dr. Carlos Vega,Marketing,MKT3013,4,Fun class discussions
+P004,Dr. Hannah Brooks,Statistics,STA3003,3,"Exams are tough, the curve helps"
+P004,Dr. Hannah Brooks,Statistics,STA3003,4,Explains concepts well
+P004,Dr. Hannah Brooks,Statistics,STA1053,5,Made stats easy to follow
+P005,Dr. Devon Okafor,Information Systems,IS4483,4,Great real-world examples
+P005,Dr. Devon Okafor,Information Systems,IS3513,5,Best security class I took
+P005,Dr. Devon Okafor,Information Systems,IS4203,3,Evening lecture runs long
+P006,Prof. Elena Park,Accounting,ACC2003,4,Patient with beginners
+P006,Prof. Elena Park,Accounting,ACC2013,3,Lots of homework
+P007,Dr. Tom Whitfield,Mathematics,MAT1214,3,Fast pace
+P007,Dr. Tom Whitfield,Mathematics,MAT1214,4,Tutoring sessions are great
+P008,Prof. Sara Nunez,English,ENG1013,5,Helpful essay feedback
+P008,Prof. Sara Nunez,English,ENG1023,4,Fair grader
+P009,Dr. Jordan Reyes,Computer Science,CS3443,3,"Slides only, few examples"
+P009,Dr. Jordan Reyes,Computer Science,CS2073,4,Good pace
+P009,Dr. Jordan Reyes,Computer Science,CS1083,4,Easy to reach outside class
+P010,Prof. Alicia Grant,Management,MGT3013,4,Interesting case studies
+P011,Prof. Marcus Bell,Finance,,,
+P012,Prof. Nora Castillo,Business Law,BLW3013,5,Engaging stories
+P013,Dr. Wei Chen,Economics,ECO2013,4,Practical examples
+P014,Dr. Lucia Ramos,Architecture,ARC2156,5,Tough studio but the critiques are great
+P014,Dr. Lucia Ramos,Architecture,ARC1213,4,"Expect long nights, worth it"
+P014,Dr. Lucia Ramos,Architecture,CSM2113,4,Very organized
+P015,Prof. Daniel Kim,Architecture,ARC1513,5,Made architecture history fun
+P015,Prof. Daniel Kim,Architecture,ARC2413,4,Great slides and site visits
+P015,Prof. Daniel Kim,Architecture,ARC2133,3,"Math heavy, go to office hours"

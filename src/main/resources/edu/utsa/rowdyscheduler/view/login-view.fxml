@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Login screen: log in with an existing account, or fill in the extra fields to create one. -->
+<StackPane styleClass="login-root" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="edu.utsa.rowdyscheduler.controller.LoginController">
+    <VBox styleClass="login-card" spacing="10" maxWidth="380" maxHeight="-Infinity">
+        <padding><Insets top="32" right="32" bottom="32" left="32"/></padding>
+
+        <Label text="RowdyScheduler" styleClass="login-title"/>
+        <Label text="Plan your semester in one place." styleClass="screen-subtitle"/>
+
+        <Label text="Username" styleClass="field-label"/>
+        <TextField fx:id="usernameField" promptText="e.g. roadrunner"/>
+        <Label text="Password" styleClass="field-label"/>
+        <PasswordField fx:id="pwField" promptText="Password" onAction="#onLogin"/>
+        <Button text="Log In" onAction="#onLogin" styleClass="primary-button" maxWidth="Infinity"/>
+
+        <Separator/>
+        <Label text="New student? Fill in these too, then Create Account." styleClass="screen-subtitle" wrapText="true"/>
+        <TextField fx:id="emailField" promptText="Email (optional)"/>
+        <ComboBox fx:id="majorChoice" promptText="Pick your major" maxWidth="Infinity"/>
+        <Button text="Create Account" onAction="#onCreateAccount" styleClass="secondary-button" maxWidth="Infinity"/>
+
+        <Label fx:id="messageLabel" styleClass="error-label" wrapText="true"/>
+    </VBox>
+</StackPane>

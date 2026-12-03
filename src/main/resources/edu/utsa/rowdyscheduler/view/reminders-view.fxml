@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.utsa.rowdyscheduler.controller.ReminderController">
+    <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+
+    <VBox spacing="2">
+        <Label text="Reminders" styleClass="screen-title"/>
+        <Label text="Registration, advising and payment dates in one place." styleClass="screen-subtitle"/>
+    </VBox>
+
+    <HBox styleClass="card" spacing="10" alignment="CENTER_LEFT">
+        <TextField fx:id="titleField" promptText="Reminder title" HBox.hgrow="ALWAYS"/>
+        <DatePicker fx:id="datePicker" promptText="Due date"/>
+        <ComboBox fx:id="typeChoice"/>
+        <Button text="+ New Reminder" onAction="#onNewReminder" styleClass="primary-button"/>
+    </HBox>
+
+    <ListView fx:id="reminderList" VBox.vgrow="ALWAYS"/>
+
+    <HBox>
+        <Button text="Delete Selected Reminder" onAction="#onDeleteReminder" styleClass="danger-button"/>
+    </HBox>
+</VBox>

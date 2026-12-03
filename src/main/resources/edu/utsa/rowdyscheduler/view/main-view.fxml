@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!--
+  The window shell. Left = sidebar, top = bar with user + log out, center = contentPane
+  where MainController.loadView() puts each screen.
+  Each sidebar button's userData is the FXML file it opens; onAction="#onGo" (from BaseController) opens it.
+  styleClass "student-only" / "admin-only" decides who sees the button.
+-->
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="edu.utsa.rowdyscheduler.controller.MainController">
+    <left>
+        <VBox styleClass="sidebar" spacing="6" prefWidth="200">
+            <padding><Insets top="20" right="12" bottom="20" left="12"/></padding>
+            <Label text="RowdyScheduler" styleClass="sidebar-title"/>
+            <VBox fx:id="navBox" spacing="4">
+                <Button text="Dashboard" userData="dashboard-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Find Classes" userData="find-classes-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Schedule" userData="schedule-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="My Degree" userData="degree-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Reminders" userData="reminders-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Class Locations" userData="locations-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Professor Info" userData="professor-view.fxml" onAction="#onGo" styleClass="nav-button,student-only" maxWidth="Infinity"/>
+                <Button text="Manage Courses" userData="admin-view.fxml" onAction="#onGo" styleClass="nav-button,admin-only" maxWidth="Infinity"/>
+            </VBox>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label text="Plan smarter. Register ready." styleClass="sidebar-footer" wrapText="true"/>
+        </VBox>
+    </left>
+    <top>
+        <HBox styleClass="topbar" spacing="12" alignment="CENTER_RIGHT">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <Label fx:id="userLabel" styleClass="user-label"/>
+            <Button text="Log Out" onAction="#onLogout" styleClass="secondary-button"/>
+        </HBox>
+    </top>
+    <center>
+        <StackPane fx:id="contentPane" styleClass="content"/>
+    </center>
+</BorderPane>

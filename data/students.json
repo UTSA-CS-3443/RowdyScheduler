@@ -1,0 +1,181 @@
+[
+  {
+    "userId": "S001",
+    "username": "roadrunner",
+    "passwordHash": "677da23a380ffa5d2af135c380619319cd1940bed8efca793845924902580c48",
+    "email": "roadrunner@example.edu",
+    "role": "STUDENT",
+    "major": "General Business Administration B.B.A.",
+    "preferredDays": "MWF",
+    "preferredCampus": "Main Campus",
+    "degree": {
+      "name": "General Business Administration B.B.A.",
+      "creditsRequired": 120,
+      "requiredCodes": [
+        "ACC2013",
+        "ACC2033",
+        "ECO2013",
+        "ECO2023",
+        "FIN3013",
+        "GBA3001",
+        "GBA3002",
+        "ISC3003",
+        "MAT1053",
+        "MGT3013",
+        "MGT3113",
+        "MKT3013",
+        "BAN1023",
+        "BAN3123",
+        "SCM3013",
+        "BU1010"
+      ],
+      "completedIds": [
+        "ENG1013-01",
+        "ENG1023-01",
+        "MAT1214-01",
+        "STA1053-01",
+        "ACC2003-01",
+        "ECO2013-01",
+        "CS1063-01",
+        "IS2063-01"
+      ],
+      "inProgressIds": []
+    },
+    "reminders": [
+      {
+        "title": "Registration opens",
+        "dueDate": "2026-10-19",
+        "type": "registration"
+      },
+      {
+        "title": "Academic advising appointment",
+        "dueDate": "2026-10-23",
+        "type": "advising"
+      },
+      {
+        "title": "Payment deadline",
+        "dueDate": "2027-01-04",
+        "type": "payment"
+      }
+    ]
+  },
+  {
+    "userId": "S002",
+    "username": "alex",
+    "passwordHash": "3c390789837c84b02925cd0abfafd904987e0c5b82fe1ede128767e902bfd1e5",
+    "email": "alex@example.edu",
+    "role": "STUDENT",
+    "major": "Computer Science B.S.",
+    "preferredDays": "TR",
+    "preferredCampus": "Main Campus",
+    "degree": {
+      "name": "Computer Science B.S.",
+      "creditsRequired": 120,
+      "requiredCodes": [
+        "CS1083",
+        "CS2113",
+        "CS2123",
+        "CS2233",
+        "CS2713",
+        "CS3333",
+        "CS3343",
+        "CS3423",
+        "CS3443",
+        "CS3733",
+        "CS3843",
+        "CS3853",
+        "MAT1213",
+        "MAT1223",
+        "MAT2253"
+      ],
+      "completedIds": [
+        "CS1063-01",
+        "ENG1013-01",
+        "ENG1023-01",
+        "MAT1214-01"
+      ],
+      "inProgressIds": [
+        "CS1083-01"
+      ]
+    },
+    "reminders": [
+      {
+        "title": "Advising hold clears",
+        "dueDate": "2026-10-21",
+        "type": "advising"
+      }
+    ]
+  },
+  {
+    "userId": "S003",
+    "username": "maya",
+    "passwordHash": "a7b7f556d30b69ffb2ea3f44810f456bf3c8586911bbe320a787f5c8a15489c1",
+    "email": "maya@example.edu",
+    "role": "STUDENT",
+    "major": "Architecture B.S.",
+    "preferredDays": "MWF",
+    "preferredCampus": "Downtown Campus",
+    "degree": {
+      "name": "Architecture B.S.",
+      "creditsRequired": 121,
+      "requiredCodes": [
+        "ARC1113",
+        "ARC1213",
+        "ARC1223",
+        "ARC1313",
+        "ARC1331",
+        "ARC1513",
+        "ARC2156",
+        "ARC2166",
+        "ARC2133",
+        "ARC2233",
+        "ARC2413",
+        "ARC2423",
+        "ARC3433",
+        "ARC3613",
+        "ARC4183",
+        "ARC4283",
+        "CSM2113",
+        "ARC3XX3",
+        "ARC3156",
+        "ARC4156",
+        "ARC4816",
+        "ARC4246",
+        "ARC4833"
+      ],
+      "completedIds": [
+        "ARC1113-01",
+        "ARC1213-01",
+        "ARC1223-01",
+        "ARC1313-01",
+        "ARC1331-01",
+        "ARC1513-01",
+        "ENG1013-01",
+        "ENG1023-01"
+      ],
+      "inProgressIds": [
+        "ARC2156-01"
+      ]
+    },
+    "reminders": [
+      {
+        "title": "Studio portfolio review",
+        "dueDate": "2026-12-04",
+        "type": "advising"
+      },
+      {
+        "title": "Registration opens",
+        "dueDate": "2027-04-05",
+        "type": "registration"
+      }
+    ]
+  },
+  {
+    "userId": "A001",
+    "username": "admin",
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "email": "registrar@example.edu",
+    "role": "ADMIN",
+    "adminLevel": "Registrar"
+  }
+]

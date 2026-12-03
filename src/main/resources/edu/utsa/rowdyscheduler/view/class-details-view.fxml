@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.utsa.rowdyscheduler.controller.CourseDetailsController">
+    <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+
+    <VBox spacing="2">
+        <Label text="Class Details" styleClass="screen-subtitle"/>
+        <Label fx:id="titleLabel" styleClass="screen-title" wrapText="true"/>
+    </VBox>
+
+    <HBox spacing="14">
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Section information" styleClass="card-title"/>
+            <Label fx:id="sectionLabel" wrapText="true"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Professor" styleClass="card-title"/>
+            <Label fx:id="professorLabel" wrapText="true"/>
+        </VBox>
+        <VBox styleClass="card" spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Fit check" styleClass="card-title"/>
+            <Label fx:id="fitLabel" wrapText="true"/>
+        </VBox>
+    </HBox>
+
+    <VBox styleClass="card" spacing="8">
+        <Label text="Notes" styleClass="card-title"/>
+        <TextArea fx:id="notesArea" promptText="Save a note about this class..." prefRowCount="3" wrapText="true"/>
+    </VBox>
+
+    <HBox spacing="10">
+        <Button fx:id="addButton" text="Add to Schedule" onAction="#onAddToSchedule" styleClass="primary-button"/>
+        <Button text="Professor Info" onAction="#onViewProfessor" styleClass="secondary-button"/>
+        <Button text="View Location" onAction="#onViewLocation" styleClass="secondary-button"/>
+        <Button text="Back to Results" userData="find-classes-view.fxml" onAction="#onGo" styleClass="secondary-button"/>
+    </HBox>
+</VBox>
