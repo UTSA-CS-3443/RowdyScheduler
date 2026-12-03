@@ -115,7 +115,4 @@ src/main/resources/edu/utsa/rowdyscheduler/view/
 - **Changes are saved to the data files permanently.** Running the app edits the files in `data/`.
   To go back to the original sample data, run `git checkout -- data/` or download the repository again.
 - **The app must be started from the project folder.** See the note under *How to run*.
-- **The data is sample data, not real UTSA data.** 
-- **The campus map is a simplified drawing.** 
-- **Some labels can be cut off at smaller window sizes.**
-- **Passwords use a plain SHA-256 hash, with no salt.**
+- **The data is sample data, not real UTSA data.**
